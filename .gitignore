@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.pdf
+*.docx
+*.jpg
+*.jpeg
+*.png
+*.pcap
+*.pcapng
+*.raw
+*.vmdk
+*.mem
+secrets/
